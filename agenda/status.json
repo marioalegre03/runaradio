@@ -3,15 +3,15 @@
   "timezone": "America/Mexico_City",
   "coverage_from": "2026-11-23",
   "coverage_through": "2027-01-17",
-  "refresh": "Actualización parcial: sólo Runaradio Zeno verificado 2026-11-28T23:40:58.287412-06:00. Azure conserva última captura 2026-11-26T15:20:57.045890-06:00, sin lectura nueva durante relevo pendiente. updated_at global conserva esa antigüedad; no acredita estado actual del audio.",
+  "refresh": "Actualización parcial: sólo Runaradio Zeno verificado 2026-11-29T15:15:23.811728-06:00. Azure conserva última captura 2026-11-26T15:20:57.045890-06:00, sin lectura nueva durante relevo pendiente. updated_at global conserva esa antigüedad; no acredita estado actual del audio.",
   "semantics": "Horarios de selección CDMX, no emisión continua de toda la ventana. Los inicios esperan pista o tanda anterior. No se agregan 20 minutos por defecto. Las emisiones de fecha única no se repiten fuera de esa fecha.",
   "stations": {
-    "runa_radio": "Captura Zeno 2026-11-28T23:40:58.287412-06:00. Ventanas de selección exportadas desde listas habilitadas con material. No confirma emisión natural ni activa RN28. WARM073 sólo28nov08–09:45 y Stereo691 sólo29nov07–08:45. Sin cambios al aire por este control.",
+    "runa_radio": "Captura Zeno 2026-11-29T15:15:23.811728-06:00. Ventanas de selección exportadas desde listas habilitadas con material. No confirma emisión natural ni activa programas preparados. Viajero544 y LHN29 en biblioteca no equivalen a selección programada. Sin cambios al aire por este control.",
     "kusfm_joven": "Recuperación parcial: Mujer Patagonia053 seleccionada sólo29nov02:10–03:10CDMX, una pasada con tandas completas, revisión de edición antes de la fecha. Fe sábado15:00–15:45. Las ocurrenciasMG23nov ya terminaron; no representan retorno semanal. Otros programas aún pendientes. Historia de un Ídolo025 renovada sólo30nov en su ventana completa; Salsa/Momentos pendientes de próxima entrega. Boleros y Algo Más recuperado sólo30nov, original21nov con revisión de renovación previa. Manifiesto del Canto008 recuperado sólo28novJoven22–23:30 y29novAventura07:10–08:40, original21nov con revisión de renovación previa.",
     "radioaventuramx": "Recuperación parcial: Reconstruyendo Fe seleccionado sólo29nov06:10–06:55CDMX, una pasada con tandas completas y revisión de edición antes de la fecha. Reemplaza Encuentro Tropical. Las ocurrenciasMG23/24nov y Mujer22nov ya terminaron; no representan retorno semanal. Otros programas aún pendientes. Historia de un Ídolo025 renovada sólo30nov en su ventana completa; Salsa/Momentos pendientes de próxima entrega. Boleros y Algo Más recuperado sólo30nov, original21nov con revisión de renovación previa. Manifiesto del Canto008 recuperado sólo28novJoven22–23:30 y29novAventura07:10–08:40, original21nov con revisión de renovación previa."
   },
   "source_updated_at": {
-    "runa_radio": "2026-11-28T23:40:58.287412-06:00",
+    "runa_radio": "2026-11-29T15:15:23.811728-06:00",
     "azure": "2026-11-26T15:20:57.045890-06:00"
   }
 }
