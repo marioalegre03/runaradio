@@ -357,9 +357,9 @@
         "start": "08:00",
         "end": "09:45",
         "name": "WARM Top 20 en español",
-        "desc": "Emisión única28nov2026, EP073 publicada25nov. Una pasada original, con tandas completas. Ventana de selección; arranque tras pista o tanda anterior. Renovación semanal sólo con nueva edición verificada.",
+        "desc": "Archivo: emitido28nov2026 desde08:13CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación.",
         "tag": "Syndicast",
-        "label": "Sábado desde08:00 · EP073 · 28nov",
+        "label": "Emitido 28nov2026 · EP073",
         "selection_window": true
       },
       {
@@ -452,9 +452,9 @@
         "start": "07:00",
         "end": "08:45",
         "name": "Stereo Productions con DJ Chus",
-        "desc": "Emisión única29nov2026, EP691 publicada27nov. Sesión CHUS & CEBALLOS B2B MARK KNIGHT. Una pasada original, con tandas completas. Ventana de selección; arranque tras pista o tanda anterior. Renovación semanal sólo con nueva edición verificada.",
+        "desc": "Archivo: emitido29nov2026 desde07:00CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación.",
         "tag": "Syndicast",
-        "label": "Domingo desde07:00 · EP691 · 29nov",
+        "label": "Emitido 29nov2026 · EP691",
         "selection_window": true
       },
       {
@@ -1253,10 +1253,10 @@
       "desc": "Desde el sábado 21 de noviembre. Micro semanal de 12:59, una sola pasada, dentro de la ventana de selección de 07:00 a 07:45. Arranque al terminar la pista o tanda anterior; música y tandas completas en el resto del bloque."
     },
     "WARM Top 20 en español": {
-      "desc": "Emisión única28nov2026, EP073 publicada25nov. Una pasada original, con tandas completas. Ventana de selección; arranque tras pista o tanda anterior. Renovación semanal sólo con nueva edición verificada."
+      "desc": "Archivo: emitido28nov2026 desde08:13CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación."
     },
     "Stereo Productions con DJ Chus": {
-      "desc": "Emisión única29nov2026, EP691 publicada27nov. Sesión CHUS & CEBALLOS B2B MARK KNIGHT. Una pasada original, con tandas completas. Ventana de selección; arranque tras pista o tanda anterior. Renovación semanal sólo con nueva edición verificada."
+      "desc": "Archivo: emitido29nov2026 desde07:00CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación."
     }
   }
 }
