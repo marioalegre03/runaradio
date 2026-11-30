@@ -1157,11 +1157,13 @@
         "selection_window": true
       },
       {
-        "start": "20:20",
-        "end": "21:20",
+        "start": "20:00",
+        "end": "21:01",
         "name": "Historia de un Ídolo",
-        "desc": "",
-        "tag": "Programa"
+        "desc": "Historia de un Ídolo: José Vélez, edición del 21 de noviembre. Emisión terminada este domingo.",
+        "tag": "Emitido",
+        "label": "Emitido 29 nov · 20:00–21:01",
+        "selection_window": true
       },
       {
         "start": "21:01",
