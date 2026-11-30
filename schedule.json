@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27",
-  "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio.",
+  "updated": "2026-11-29",
+  "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio. Excepciones del domingo29nov sólo en la fecha indicada; no cambian la parrilla semanal.",
   "days": {
     "lun": [
       {
@@ -1066,6 +1066,121 @@
         "label": "23:00–23:59 · ventana de selección",
         "selection_window": true
       }
+    ],
+    "2026-11-29": [
+      {
+        "start": "00:00",
+        "end": "00:05",
+        "name": "Himno Nacional",
+        "desc": "Interrumpe programacion",
+        "tag": "Oficial"
+      },
+      {
+        "start": "02:20",
+        "end": "05:20",
+        "name": "Mi Aire",
+        "desc": "Stream remoto (ya existe en Zeno)",
+        "tag": "Música"
+      },
+      {
+        "start": "07:00",
+        "end": "08:45",
+        "name": "Stereo Productions con DJ Chus",
+        "desc": "EP691: CHUS & CEBALLOS B2B MARK KNIGHT. Emitido el 29 de noviembre a las 07:00 CDMX.",
+        "tag": "Syndicast",
+        "label": "Emitido 29 nov · EP691",
+        "selection_window": true
+      },
+      {
+        "start": "09:20",
+        "end": "10:30",
+        "name": "El Mundo en 60 Minutos",
+        "desc": "",
+        "tag": "Programa"
+      },
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "name": "El Arcón del Rock",
+        "desc": "",
+        "tag": "Programa"
+      },
+      {
+        "start": "11:30",
+        "end": "12:00",
+        "name": "El Programa Nuestro de Cada Día",
+        "desc": "El Himno de las 12:00 interrumpe el cierre",
+        "tag": "Programa"
+      },
+      {
+        "start": "12:00",
+        "end": "12:05",
+        "name": "Himno Nacional",
+        "desc": "Interrumpe programacion",
+        "tag": "Oficial"
+      },
+      {
+        "start": "13:20",
+        "end": "15:05",
+        "name": "Viajero Frecuente",
+        "desc": "VIAJERO 538",
+        "tag": "Programa"
+      },
+      {
+        "start": "15:20",
+        "end": "17:20",
+        "name": "Viejitos Chotos",
+        "desc": "",
+        "tag": "Programa"
+      },
+      {
+        "start": "17:20",
+        "end": "18:20",
+        "name": "Momentos de Romance",
+        "desc": "",
+        "tag": "Programa"
+      },
+      {
+        "start": "18:20",
+        "end": "19:20",
+        "name": "La Hora de la Salsa Romántica",
+        "desc": "",
+        "tag": "Programa"
+      },
+      {
+        "start": "19:00",
+        "end": "20:00",
+        "name": "Música Runaradio",
+        "desc": "Este domingo, música en lugar de Noches de Romance.",
+        "tag": "Sólo 29 nov",
+        "label": "29 nov · sin Noches de Romance",
+        "selection_window": true
+      },
+      {
+        "start": "20:20",
+        "end": "21:20",
+        "name": "Historia de un Ídolo",
+        "desc": "",
+        "tag": "Programa"
+      },
+      {
+        "start": "21:01",
+        "end": "21:58",
+        "name": "Boleros y Algo Más",
+        "desc": "Boleros y Algo Más, edición del 21 de noviembre. La emisión de este domingo terminó a las 21:58.",
+        "tag": "Emitido",
+        "label": "Emitido 29 nov · 21:01–21:58",
+        "selection_window": true
+      },
+      {
+        "start": "22:02",
+        "end": "23:50",
+        "name": "La Hora Nacional",
+        "desc": "La Hora Nacional del 29 de noviembre: Federal y después Complementaria. Comenzó a las 22:02; hora de término por confirmar.",
+        "tag": "Programa",
+        "label": "29 nov · desde las 22:02",
+        "selection_window": true
+      }
     ]
   },
   "shows": {
@@ -1256,7 +1371,7 @@
       "desc": "Archivo: emitido28nov2026 desde08:13CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación."
     },
     "Stereo Productions con DJ Chus": {
-      "desc": "Archivo: emitido29nov2026 desde07:00CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación."
+      "desc": "EP691: CHUS & CEBALLOS B2B MARK KNIGHT. Emitido el 29 de noviembre a las 07:00 CDMX."
     }
   }
 }
