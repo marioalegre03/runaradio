@@ -1176,11 +1176,11 @@
       },
       {
         "start": "22:02",
-        "end": "23:50",
+        "end": "23:02",
         "name": "La Hora Nacional",
-        "desc": "La Hora Nacional del 29 de noviembre: Federal y después Complementaria. Comenzó a las 22:02; hora de término por confirmar.",
-        "tag": "Programa",
-        "label": "29 nov · desde las 22:02",
+        "desc": "La Hora Nacional del 29 de noviembre: Federal y después Complementaria. La emisión de este domingo terminó a las 23:02.",
+        "tag": "Emitido",
+        "label": "Emitido 29 nov · 22:02–23:02",
         "selection_window": true
       }
     ]

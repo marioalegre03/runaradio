@@ -606,8 +606,8 @@
     "name": "La Hora Nacional",
     "title": "La Hora Nacional",
     "start": "2026-11-29T22:00:00-06:00",
-    "end": "2026-11-29T23:50:00-06:00",
-    "description": "Edición29nov2026: federal y complementaria completas,30min cada una, una pasada sólo29nov desde22h. Sin pizarra ni conteo. Excepción de comerciales previos autorizada29nov20:57 para proteger el cruce, sin cortar programas. No repetir edición el domingo siguiente.",
+    "end": "2026-11-29T23:02:29-06:00",
+    "description": "Edición29nov2026: federal y complementaria completas,30min cada una, una pasada sólo29nov desde22h. Cierre natural verificado en el motor Zeno a las23:02:29CDMX (fin de Complementaria). Sin pizarra ni conteo. Excepción de comerciales previos autorizada29nov20:57 para proteger el cruce, sin cortar programas. No repetir edición el domingo siguiente.",
     "data_updated_at": "2026-11-29T22:05:36.410451-06:00",
     "coverage_through": "2027-01-17"
   },
