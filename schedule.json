@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio. Excepciones del domingo29nov sólo en la fecha indicada; no cambian la parrilla semanal.",
   "days": {
     "lun": [
@@ -357,9 +357,9 @@
         "start": "08:00",
         "end": "09:45",
         "name": "WARM Top 20 en español",
-        "desc": "Archivo: emitido28nov2026 desde08:13CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación.",
+        "desc": "Edición EP074 (58:55), una sola emisión el sábado 5 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas.",
         "tag": "Syndicast",
-        "label": "Emitido 28nov2026 · EP073",
+        "label": "Sábado 5 dic · EP074",
         "selection_window": true
       },
       {
@@ -1370,7 +1370,7 @@
       "desc": "Desde el sábado 21 de noviembre. Micro semanal de 12:59, una sola pasada, dentro de la ventana de selección de 07:00 a 07:45. Arranque al terminar la pista o tanda anterior; música y tandas completas en el resto del bloque."
     },
     "WARM Top 20 en español": {
-      "desc": "Archivo: emitido28nov2026 desde08:13CDMX, una pasada según historial y tanda posterior completa. Sin escucha integral propia acreditada. No es próxima programación ni repetición autorizada; nueva edición pendiente de verificación."
+      "desc": "Edición EP074 (58:55), una sola emisión el sábado 5 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas."
     },
     "Stereo Productions con DJ Chus": {
       "desc": "EP691: CHUS & CEBALLOS B2B MARK KNIGHT. Emitido el 29 de noviembre a las 07:00 CDMX."
