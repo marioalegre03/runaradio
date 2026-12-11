@@ -549,6 +549,15 @@
     "coverage_through": "2027-01-18"
   },
   {
+    "name": "El Espejo",
+    "title": "El Espejo",
+    "start": "2026-12-13T07:00:00-06:00",
+    "end": "2026-12-13T08:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
     "name": "El Mundo en 60 Minutos",
     "title": "El Mundo en 60 Minutos",
     "start": "2026-12-13T09:00:00-06:00",
@@ -558,21 +567,12 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Arcon del Rock",
-    "title": "El Arcon del Rock",
+    "name": "Viajero Frecuente",
+    "title": "Viajero Frecuente",
     "start": "2026-12-13T10:10:00-06:00",
-    "end": "2026-12-13T11:10:00-06:00",
+    "end": "2026-12-13T13:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
-    "coverage_through": "2027-01-18"
-  },
-  {
-    "name": "El Programa Nuestro de Cada Dia",
-    "title": "El Programa Nuestro de Cada Dia",
-    "start": "2026-12-13T11:10:00-06:00",
-    "end": "2026-12-13T12:10:00-06:00",
-    "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -585,12 +585,21 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Espejo",
-    "title": "El Espejo",
+    "name": "El Top 5 Latinoamerica",
+    "title": "El Top 5 Latinoamerica",
     "start": "2026-12-13T13:00:00-06:00",
     "end": "2026-12-13T14:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
+    "name": "Atravesando Decadas",
+    "title": "Atravesando Decadas",
+    "start": "2026-12-13T14:00:00-06:00",
+    "end": "2026-12-13T15:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -1188,6 +1197,15 @@
     "coverage_through": "2027-01-18"
   },
   {
+    "name": "El Espejo",
+    "title": "El Espejo",
+    "start": "2026-12-20T07:00:00-06:00",
+    "end": "2026-12-20T08:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
     "name": "El Mundo en 60 Minutos",
     "title": "El Mundo en 60 Minutos",
     "start": "2026-12-20T09:00:00-06:00",
@@ -1197,21 +1215,12 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Arcon del Rock",
-    "title": "El Arcon del Rock",
+    "name": "Viajero Frecuente",
+    "title": "Viajero Frecuente",
     "start": "2026-12-20T10:10:00-06:00",
-    "end": "2026-12-20T11:10:00-06:00",
+    "end": "2026-12-20T13:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
-    "coverage_through": "2027-01-18"
-  },
-  {
-    "name": "El Programa Nuestro de Cada Dia",
-    "title": "El Programa Nuestro de Cada Dia",
-    "start": "2026-12-20T11:10:00-06:00",
-    "end": "2026-12-20T12:10:00-06:00",
-    "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -1224,12 +1233,21 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Espejo",
-    "title": "El Espejo",
+    "name": "El Top 5 Latinoamerica",
+    "title": "El Top 5 Latinoamerica",
     "start": "2026-12-20T13:00:00-06:00",
     "end": "2026-12-20T14:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
+    "name": "Atravesando Decadas",
+    "title": "Atravesando Decadas",
+    "start": "2026-12-20T14:00:00-06:00",
+    "end": "2026-12-20T15:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -1827,6 +1845,15 @@
     "coverage_through": "2027-01-18"
   },
   {
+    "name": "El Espejo",
+    "title": "El Espejo",
+    "start": "2026-12-27T07:00:00-06:00",
+    "end": "2026-12-27T08:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
     "name": "El Mundo en 60 Minutos",
     "title": "El Mundo en 60 Minutos",
     "start": "2026-12-27T09:00:00-06:00",
@@ -1836,21 +1863,12 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Arcon del Rock",
-    "title": "El Arcon del Rock",
+    "name": "Viajero Frecuente",
+    "title": "Viajero Frecuente",
     "start": "2026-12-27T10:10:00-06:00",
-    "end": "2026-12-27T11:10:00-06:00",
+    "end": "2026-12-27T13:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
-    "coverage_through": "2027-01-18"
-  },
-  {
-    "name": "El Programa Nuestro de Cada Dia",
-    "title": "El Programa Nuestro de Cada Dia",
-    "start": "2026-12-27T11:10:00-06:00",
-    "end": "2026-12-27T12:10:00-06:00",
-    "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -1863,12 +1881,21 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Espejo",
-    "title": "El Espejo",
+    "name": "El Top 5 Latinoamerica",
+    "title": "El Top 5 Latinoamerica",
     "start": "2026-12-27T13:00:00-06:00",
     "end": "2026-12-27T14:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
+    "name": "Atravesando Decadas",
+    "title": "Atravesando Decadas",
+    "start": "2026-12-27T14:00:00-06:00",
+    "end": "2026-12-27T15:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -2448,6 +2475,15 @@
     "coverage_through": "2027-01-18"
   },
   {
+    "name": "El Espejo",
+    "title": "El Espejo",
+    "start": "2027-01-03T07:00:00-06:00",
+    "end": "2027-01-03T08:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
     "name": "El Mundo en 60 Minutos",
     "title": "El Mundo en 60 Minutos",
     "start": "2027-01-03T09:00:00-06:00",
@@ -2457,21 +2493,12 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Arcon del Rock",
-    "title": "El Arcon del Rock",
+    "name": "Viajero Frecuente",
+    "title": "Viajero Frecuente",
     "start": "2027-01-03T10:10:00-06:00",
-    "end": "2027-01-03T11:10:00-06:00",
+    "end": "2027-01-03T13:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
-    "coverage_through": "2027-01-18"
-  },
-  {
-    "name": "El Programa Nuestro de Cada Dia",
-    "title": "El Programa Nuestro de Cada Dia",
-    "start": "2027-01-03T11:10:00-06:00",
-    "end": "2027-01-03T12:10:00-06:00",
-    "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -2484,12 +2511,21 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Espejo",
-    "title": "El Espejo",
+    "name": "El Top 5 Latinoamerica",
+    "title": "El Top 5 Latinoamerica",
     "start": "2027-01-03T13:00:00-06:00",
     "end": "2027-01-03T14:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
+    "name": "Atravesando Decadas",
+    "title": "Atravesando Decadas",
+    "start": "2027-01-03T14:00:00-06:00",
+    "end": "2027-01-03T15:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -3069,6 +3105,15 @@
     "coverage_through": "2027-01-18"
   },
   {
+    "name": "El Espejo",
+    "title": "El Espejo",
+    "start": "2027-01-10T07:00:00-06:00",
+    "end": "2027-01-10T08:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
     "name": "El Mundo en 60 Minutos",
     "title": "El Mundo en 60 Minutos",
     "start": "2027-01-10T09:00:00-06:00",
@@ -3078,21 +3123,12 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Arcon del Rock",
-    "title": "El Arcon del Rock",
+    "name": "Viajero Frecuente",
+    "title": "Viajero Frecuente",
     "start": "2027-01-10T10:10:00-06:00",
-    "end": "2027-01-10T11:10:00-06:00",
+    "end": "2027-01-10T13:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
-    "coverage_through": "2027-01-18"
-  },
-  {
-    "name": "El Programa Nuestro de Cada Dia",
-    "title": "El Programa Nuestro de Cada Dia",
-    "start": "2027-01-10T11:10:00-06:00",
-    "end": "2027-01-10T12:10:00-06:00",
-    "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -3105,12 +3141,21 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Espejo",
-    "title": "El Espejo",
+    "name": "El Top 5 Latinoamerica",
+    "title": "El Top 5 Latinoamerica",
     "start": "2027-01-10T13:00:00-06:00",
     "end": "2027-01-10T14:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
+    "name": "Atravesando Decadas",
+    "title": "Atravesando Decadas",
+    "start": "2027-01-10T14:00:00-06:00",
+    "end": "2027-01-10T15:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -3690,6 +3735,15 @@
     "coverage_through": "2027-01-18"
   },
   {
+    "name": "El Espejo",
+    "title": "El Espejo",
+    "start": "2027-01-17T07:00:00-06:00",
+    "end": "2027-01-17T08:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
     "name": "El Mundo en 60 Minutos",
     "title": "El Mundo en 60 Minutos",
     "start": "2027-01-17T09:00:00-06:00",
@@ -3699,21 +3753,12 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Arcon del Rock",
-    "title": "El Arcon del Rock",
+    "name": "Viajero Frecuente",
+    "title": "Viajero Frecuente",
     "start": "2027-01-17T10:10:00-06:00",
-    "end": "2027-01-17T11:10:00-06:00",
+    "end": "2027-01-17T13:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
-    "coverage_through": "2027-01-18"
-  },
-  {
-    "name": "El Programa Nuestro de Cada Dia",
-    "title": "El Programa Nuestro de Cada Dia",
-    "start": "2027-01-17T11:10:00-06:00",
-    "end": "2027-01-17T12:10:00-06:00",
-    "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
@@ -3726,12 +3771,21 @@
     "coverage_through": "2027-01-18"
   },
   {
-    "name": "El Espejo",
-    "title": "El Espejo",
+    "name": "El Top 5 Latinoamerica",
+    "title": "El Top 5 Latinoamerica",
     "start": "2027-01-17T13:00:00-06:00",
     "end": "2027-01-17T14:00:00-06:00",
     "description": "",
-    "data_updated_at": "2026-12-09T18:45:00-06:00",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
+    "coverage_through": "2027-01-18"
+  },
+  {
+    "name": "Atravesando Decadas",
+    "title": "Atravesando Decadas",
+    "start": "2027-01-17T14:00:00-06:00",
+    "end": "2027-01-17T15:00:00-06:00",
+    "description": "",
+    "data_updated_at": "2026-12-10T22:10:00-06:00",
     "coverage_through": "2027-01-18"
   },
   {
