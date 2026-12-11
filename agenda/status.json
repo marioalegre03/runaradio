@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T01:45:00-06:00",
+  "updated_at": "2026-12-11T17:47:00-06:00",
   "timezone": "America/Mexico_City",
   "coverage_from": "2026-12-07",
   "coverage_through": "2027-01-18",
-  "refresh": "Parrilla de Runaradio leída de la API pública de AzuraCast de Zeno (mmybj7q3e2mvv.pl.zeno.fm, estación 1 'Runaradio') el 2026-12-09 18:45 CDMX, ventana 7dic2026-18ene2027. KusFM Joven y Radio Aventura MX no tienen automatización propia: en Zeno sólo pasan música en automático (verificado 9dic2026) y KusFM Joven no tiene señal propia; el reproductor de estacionkusmedios.org manda esas pestañas a la señal de Runaradio, por eso publican la misma parrilla. Actualización 11dic2026 01:45 CDMX: cambio de parrilla del domingo en Zeno (Viajero Frecuente 10:10-13:00, partido al aire por el Himno de las 12:00; El Top 5 Latinoamérica 13:00-14:00; Atravesando Décadas 14:00-15:00; El Espejo 07:00-08:00; salen El Arcón del Rock y El Programa Nuestro de Cada Día del domingo). El resto de los días conserva la captura del 9dic2026.",
+  "refresh": "Parrilla de Runaradio leída de la API pública de AzuraCast de Zeno (mmybj7q3e2mvv.pl.zeno.fm, estación 1 'Runaradio') el 2026-12-11 17:47 (hora del centro). Sin cambios de programación: se refrescan marcas de lectura y cobertura.",
   "semantics": "Horarios CDMX de selección, no emisión continua de toda la ventana. El inicio puede variar por tandas. Literatura Runaradio y Productora MG no se muestran en la página.",
   "stations": {
     "runa_radio": "Captura directa de la programación de Zeno AzuraCast 2026-12-09T18:45-06:00. Dos programas salen por regla y no como playlist programada: La Hora Nacional (domingos 22:00-23:05, puntual) y Buenas Noticias (lun-vie 10:00-12:00; en Zeno sólo está programada de martes a viernes, las ediciones del lunes se cargan a mano). El bloque 13:00-16:00 aparece como 'Noticias News', que es el nombre del playlist en Zeno; dentro van Noticias News, Nuestros Artistas, Runaradio Noticias y los lunes Cuidado con el monstruo. El domingo 13:00 ahora es 'El Espejo' (Viajero Frecuente ya no está programado).",
