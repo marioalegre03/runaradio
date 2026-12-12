@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T01:46:00-06:00",
+  "updated_at": "2026-12-12T09:49:00-06:00",
   "timezone": "America/Mexico_City",
   "coverage_from": "2026-12-07",
   "coverage_through": "2027-01-18",
-  "refresh": "Parrilla de Runaradio leída de la API pública de AzuraCast de Zeno (mmybj7q3e2mvv.pl.zeno.fm, estación 1 'Runaradio') el 2026-12-12 01:46 (hora del centro). Sin cambios de programación: se refrescan marcas de lectura y cobertura.",
+  "refresh": "Parrilla de Runaradio leída de la API pública de AzuraCast de Zeno (mmybj7q3e2mvv.pl.zeno.fm, estación 1 'Runaradio') el 2026-12-12 09:49 (hora del centro). Sin cambios de programación: se refrescan marcas de lectura y cobertura.",
   "semantics": "Horarios CDMX de selección, no emisión continua de toda la ventana. El inicio puede variar por tandas. Literatura Runaradio y Productora MG no se muestran en la página.",
   "stations": {
     "runa_radio": "Captura directa de la programación de Zeno AzuraCast 2026-12-09T18:45-06:00. Dos programas salen por regla y no como playlist programada: La Hora Nacional (domingos 22:00-23:05, puntual) y Buenas Noticias (lun-vie 10:00-12:00; en Zeno sólo está programada de martes a viernes, las ediciones del lunes se cargan a mano). El bloque 13:00-16:00 aparece como 'Noticias News', que es el nombre del playlist en Zeno; dentro van Noticias News, Nuestros Artistas, Runaradio Noticias y los lunes Cuidado con el monstruo. El domingo 13:00 ahora es 'El Espejo' (Viajero Frecuente ya no está programado).",
