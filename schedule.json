@@ -357,9 +357,9 @@
         "start": "08:00",
         "end": "09:45",
         "name": "Syndicast Dance Essentials",
-        "desc": "Edición EP074 (58:55), una sola emisión el sábado 5 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas.",
+        "desc": "Edición Semana 51 de 2026 (59:16), una sola emisión el sábado 19 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas.",
         "tag": "Syndicast",
-        "label": "Sábado 5 dic · EP074",
+        "label": "Sábado 19 dic · Semana 51",
         "selection_window": true
       },
       {
@@ -1371,7 +1371,7 @@
       "desc": "EP691: CHUS & CEBALLOS B2B MARK KNIGHT. Emitido el 29 de noviembre a las 07:00 CDMX."
     },
     "Syndicast Dance Essentials": {
-      "desc": "Edición EP074 (58:55), una sola emisión el sábado 5 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas."
+      "desc": "Edición Semana 51 de 2026 (59:16), una sola emisión el sábado 19 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas."
     }
   }
 }
