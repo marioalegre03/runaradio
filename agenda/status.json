@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T09:53:05-06:00",
+  "updated_at": "2026-12-15T09:55:14-06:00",
   "timezone": "America/Mexico_City",
   "coverage_from": "2026-12-07",
   "coverage_through": "2027-01-18",
-  "refresh": "Captura de la parrilla pública de Zeno, estación Runaradio, 2026-12-14T09:53:05-06:00. Incluye las ventanas del 14 de diciembre de Buenas Noticias y Noticias News.",
+  "refresh": "Captura de la parrilla publica de Zeno, estacion Runaradio, 2026-12-15T09:55:14-06:00. Incluye la ventana del 15 de diciembre de Noticias News.",
   "semantics": "Horarios CDMX de selección, no emisión continua de toda la ventana. El inicio puede variar por tandas. Literatura Runaradio y Productora MG no se muestran en la página.",
   "stations": {
     "runa_radio": "Parrilla del motor Zeno Runaradio. El domingo Viajero Frecuente se lista a las 10:10, El Top 5 Latinoamérica a las 13:00 y La Hora Nacional a las 22:00. El bloque Noticias News figura en las ventanas vigentes del motor.",
@@ -11,7 +11,7 @@
     "radioaventuramx": "Sin parrilla propia: la estación 'radioaventura mx' de Zeno sólo pasa música en automático (verificado 9dic2026). Publica la parrilla de Runaradio porque el reproductor del sitio transmite esa señal en esta pestaña."
   },
   "source_updated_at": {
-    "runa_radio": "2026-12-14T09:53:05-06:00",
-    "zeno_api": "2026-12-14T09:53:05-06:00"
+    "runa_radio": "2026-12-15T09:55:14-06:00",
+    "zeno_api": "2026-12-15T09:55:14-06:00"
   }
 }
