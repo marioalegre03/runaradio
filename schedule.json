@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio. Excepciones del domingo29nov sólo en la fecha indicada; no cambian la parrilla semanal. Domingo actualizado 10dic2026 contra Zeno: Viajero Frecuente 10:10-13:00 (el Himno lo parte), El Top 5 Latinoamerica 13:00-14:00, Atravesando Decadas 14:00-15:00; El Espejo 07:00-08:00; salen El Arcon del Rock y El Programa Nuestro del domingo.",
+  "updated": "2026-12-21",
+  "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio. Excepciones del domingo29nov sólo en la fecha indicada; no cambian la parrilla semanal. Domingo actualizado 10dic2026 contra Zeno: Viajero Frecuente 10:10-13:00 (el Himno lo parte), El Top 5 Latinoamerica 13:00-14:00, Atravesando Decadas 14:00-15:00; El Espejo 07:00-08:00; salen El Arcon del Rock y El Programa Nuestro del domingo. Sábado actualizado 21dic2026 contra Zeno: Syndicast Dance Essentials 08:00-09:45 y Stereo Productions 13:10-14:10, ambas con la emisión del 26 de diciembre; Atravesando Décadas 12:10-13:10; Zona de Fuego 15:00-17:10 (su programa dura 2:02:42 y antes se comía KM de Rock). KM de Rock y el resto de la tarde conservan su última revisión.",
   "days": {
     "lun": [
       {
@@ -357,9 +357,9 @@
         "start": "08:00",
         "end": "09:45",
         "name": "Syndicast Dance Essentials",
-        "desc": "Edición Semana 51 de 2026 (59:16), una sola emisión el sábado 19 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas.",
+        "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada en la ventana de 08:00 a 09:45. El inicio espera la pista o tanda anterior; tandas completas.",
         "tag": "Syndicast",
-        "label": "Sábado 19 dic · Semana 51",
+        "label": "Sábado 26 dic",
         "selection_window": true
       },
       {
@@ -377,17 +377,26 @@
         "tag": "Oficial"
       },
       {
-        "start": "12:30",
-        "end": "13:30",
+        "start": "12:10",
+        "end": "13:10",
         "name": "Atravesando Décadas",
         "desc": "",
         "tag": "Programa"
       },
       {
-        "start": "16:30",
-        "end": "17:30",
+        "start": "13:10",
+        "end": "14:10",
+        "name": "Stereo Productions",
+        "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada en ventana de 13:10 a 14:10; arranca al terminar la pista o tanda anterior.",
+        "tag": "Syndicast",
+        "label": "Sábado 26 dic · desde el 26 dic",
+        "selection_window": true
+      },
+      {
+        "start": "15:00",
+        "end": "17:10",
         "name": "Zona de Fuego",
-        "desc": "",
+        "desc": "Programa de dos horas (2:02:42) en ventana de 15:00 a 17:10; arranca al terminar la pista o tanda anterior.",
         "tag": "Programa"
       },
       {
@@ -1367,11 +1376,11 @@
     "Reconstruyendo Fe": {
       "desc": "Desde el sábado 21 de noviembre. Micro semanal de 12:59, una sola pasada, dentro de la ventana de selección de 07:00 a 07:45. Arranque al terminar la pista o tanda anterior; música y tandas completas en el resto del bloque."
     },
-    "Stereo Productions con DJ Chus": {
-      "desc": "EP691: CHUS & CEBALLOS B2B MARK KNIGHT. Emitido el 29 de noviembre a las 07:00 CDMX."
-    },
     "Syndicast Dance Essentials": {
-      "desc": "Edición Semana 51 de 2026 (59:16), una sola emisión el sábado 19 de diciembre de 2026. Ventana de selección: el inicio espera la pista o tanda anterior; tandas completas."
+      "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada en la ventana de 08:00 a 09:45."
+    },
+    "Stereo Productions": {
+      "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada en ventana de 13:10 a 14:10."
     }
   }
 }
