@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-21",
-  "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio. Excepciones del domingo29nov sólo en la fecha indicada; no cambian la parrilla semanal. Domingo actualizado 10dic2026 contra Zeno: Viajero Frecuente 10:10-13:00 (el Himno lo parte), El Top 5 Latinoamerica 13:00-14:00, Atravesando Decadas 14:00-15:00; El Espejo 07:00-08:00; salen El Arcon del Rock y El Programa Nuestro del domingo. Sábado actualizado 21dic2026 contra Zeno: Syndicast Dance Essentials 08:00-09:45 y Stereo Productions 13:10-14:10, ambas con la emisión del 26 de diciembre; Atravesando Décadas 12:10-13:10; Zona de Fuego 15:00-17:10 (su programa dura 2:02:42 y antes se comía KM de Rock). KM de Rock y el resto de la tarde conservan su última revisión.",
+  "note": "Parrilla semanal de Runaradio (Estacion Kus Medios). Formato 24h, hora del centro de Mexico (CDMX). Si end <= start, el bloque cruza medianoche. \"shows\" ficha imagen y descripcion de cada espacio. Viernes actualizado contra Zeno27nov15:10; horarios son ventanas de selección sin desfase fijo de20min. Otros días conservan su última revisión, no quedan certificados por este cambio. Excepciones del domingo29nov sólo en la fecha indicada; no cambian la parrilla semanal. Domingo actualizado 10dic2026 contra Zeno: Viajero Frecuente 10:10-13:00 (el Himno lo parte), El Top 5 Latinoamerica 13:00-14:00, Atravesando Decadas 14:00-15:00; El Espejo 07:00-08:00; salen El Arcon del Rock y El Programa Nuestro del domingo. Sábado actualizado 21dic2026 contra Zeno: Syndicast Dance Essentials 08:00-09:45 y Stereo Productions 13:10-14:10, ambas con la emisión del 26 de diciembre; Atravesando Décadas 12:10-13:10; Zona de Fuego 15:00-17:10 (su programa dura 2:02:42 y antes se comía KM de Rock). KM de Rock y el resto de la tarde conservan su última revisión. Sábado 21dic2026: se conserva la regla de +20 minutos entre el motor y la parrilla publicada (Luis, 18oct: la emisión no se mueve, la parrilla va 20 minutos después porque primero va el bloque de spots). Zona de Fuego en el motor 15:00-17:10 (antes 16:10-17:10, el programa dura 2:02:42 y se comía KM de Rock); en la web 15:20-17:30. Alta de Stereo Productions con la emisión del 26 dic (motor 13:10-14:10, web 13:30-14:30) y Dance Essentials al 26 dic (motor 08:00-09:45, web 08:20-10:05).",
   "days": {
     "lun": [
       {
@@ -354,10 +354,10 @@
         "label": "Sábado 07:00–07:45 · ventana desde 21 nov"
       },
       {
-        "start": "08:00",
-        "end": "09:45",
+        "start": "08:20",
+        "end": "10:05",
         "name": "Syndicast Dance Essentials",
-        "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada en la ventana de 08:00 a 09:45. El inicio espera la pista o tanda anterior; tandas completas.",
+        "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada. Ventana del motor 08:00 a 09:45; la parrilla publicada va 20 minutos después.",
         "tag": "Syndicast",
         "label": "Sábado 26 dic",
         "selection_window": true
@@ -377,26 +377,26 @@
         "tag": "Oficial"
       },
       {
-        "start": "12:10",
-        "end": "13:10",
+        "start": "12:30",
+        "end": "13:30",
         "name": "Atravesando Décadas",
         "desc": "",
         "tag": "Programa"
       },
       {
-        "start": "13:10",
-        "end": "14:10",
+        "start": "13:30",
+        "end": "14:30",
         "name": "Stereo Productions",
-        "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada en ventana de 13:10 a 14:10; arranca al terminar la pista o tanda anterior.",
+        "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada. Ventana del motor 13:10 a 14:10; la parrilla publicada va 20 minutos después.",
         "tag": "Syndicast",
         "label": "Sábado 26 dic · desde el 26 dic",
         "selection_window": true
       },
       {
-        "start": "15:00",
-        "end": "17:10",
+        "start": "15:20",
+        "end": "17:30",
         "name": "Zona de Fuego",
-        "desc": "Programa de dos horas (2:02:42) en ventana de 15:00 a 17:10; arranca al terminar la pista o tanda anterior.",
+        "desc": "Programa de dos horas (2:02:42). En el motor la ventana es 15:00 a 17:10; la parrilla publicada va 20 minutos después, como el resto.",
         "tag": "Programa"
       },
       {
@@ -1377,10 +1377,10 @@
       "desc": "Desde el sábado 21 de noviembre. Micro semanal de 12:59, una sola pasada, dentro de la ventana de selección de 07:00 a 07:45. Arranque al terminar la pista o tanda anterior; música y tandas completas en el resto del bloque."
     },
     "Syndicast Dance Essentials": {
-      "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada en la ventana de 08:00 a 09:45."
+      "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada."
     },
     "Stereo Productions": {
-      "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada en ventana de 13:10 a 14:10."
+      "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada."
     }
   }
 }
