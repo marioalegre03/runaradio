@@ -359,7 +359,7 @@
         "name": "Syndicast Dance Essentials",
         "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada. Ventana del motor 08:00 a 09:45; la parrilla publicada va 20 minutos después.",
         "tag": "Syndicast",
-        "label": "Sábado 26 dic",
+        "label": "Sábado 08:20–10:05 · desde el 26 dic",
         "selection_window": true
       },
       {
@@ -389,7 +389,7 @@
         "name": "Stereo Productions",
         "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada. Ventana del motor 13:10 a 14:10; la parrilla publicada va 20 minutos después.",
         "tag": "Syndicast",
-        "label": "Sábado 26 dic · desde el 26 dic",
+        "label": "Sábado 13:30–14:30 · desde el 26 dic",
         "selection_window": true
       },
       {
