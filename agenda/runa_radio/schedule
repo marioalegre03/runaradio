@@ -1811,10 +1811,10 @@
  {
   "name": "Zona de Fuego",
   "title": "Zona de Fuego",
-  "start": "2026-12-26T16:10:00-06:00",
+  "start": "2026-12-26T15:00:00-06:00",
   "end": "2026-12-26T17:10:00-06:00",
   "description": "Playlist: Zona de Fuego",
-  "data_updated_at": "2026-12-15T09:55:14-06:00",
+  "data_updated_at": "2026-12-21T18:12:00-06:00",
   "coverage_through": "2027-01-18"
  },
  {
@@ -2441,10 +2441,10 @@
  {
   "name": "Zona de Fuego",
   "title": "Zona de Fuego",
-  "start": "2027-01-02T16:10:00-06:00",
+  "start": "2027-01-02T15:00:00-06:00",
   "end": "2027-01-02T17:10:00-06:00",
   "description": "Playlist: Zona de Fuego",
-  "data_updated_at": "2026-12-15T09:55:14-06:00",
+  "data_updated_at": "2026-12-21T18:12:00-06:00",
   "coverage_through": "2027-01-18"
  },
  {
@@ -3062,10 +3062,10 @@
  {
   "name": "Zona de Fuego",
   "title": "Zona de Fuego",
-  "start": "2027-01-09T16:10:00-06:00",
+  "start": "2027-01-09T15:00:00-06:00",
   "end": "2027-01-09T17:10:00-06:00",
   "description": "Playlist: Zona de Fuego",
-  "data_updated_at": "2026-12-15T09:55:14-06:00",
+  "data_updated_at": "2026-12-21T18:12:00-06:00",
   "coverage_through": "2027-01-18"
  },
  {
@@ -3683,10 +3683,10 @@
  {
   "name": "Zona de Fuego",
   "title": "Zona de Fuego",
-  "start": "2027-01-16T16:10:00-06:00",
+  "start": "2027-01-16T15:00:00-06:00",
   "end": "2027-01-16T17:10:00-06:00",
   "description": "Playlist: Zona de Fuego",
-  "data_updated_at": "2026-12-15T09:55:14-06:00",
+  "data_updated_at": "2026-12-21T18:12:00-06:00",
   "coverage_through": "2027-01-18"
  },
  {
