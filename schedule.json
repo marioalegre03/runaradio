@@ -378,7 +378,7 @@
         "start": "08:20",
         "end": "10:05",
         "name": "Syndicast Dance Essentials",
-        "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada. Ventana del motor 08:00 a 09:45; la parrilla publicada va 20 minutos después.",
+        "desc": "Emisión del sábado 26 de diciembre de 2026 (59:04), una sola pasada. Ventana del motor 08:00 a 09:45; la parrilla publicada va 20 minutos después.",
         "tag": "Syndicast",
         "label": "Sábado 08:20–10:05 · desde el 26 dic",
         "selection_window": true
@@ -1398,7 +1398,7 @@
       "desc": "Desde el sábado 21 de noviembre. Micro semanal de 12:59, una sola pasada, dentro de la ventana de selección de 07:00 a 07:45. Arranque al terminar la pista o tanda anterior; música y tandas completas en el resto del bloque."
     },
     "Syndicast Dance Essentials": {
-      "desc": "Emisión del sábado 26 de diciembre de 2026 (59:16), una sola pasada."
+      "desc": "Emisión del sábado 26 de diciembre de 2026 (59:04), una sola pasada."
     },
     "Stereo Productions": {
       "desc": "Emisión del sábado 26 de diciembre de 2026 (60:00), una sola pasada."
